@@ -7,7 +7,7 @@ name = "Prowlarr"
 description.en = "Complete management of your indexers for Radarr, Sonarr, Lidarr..."
 description.fr = "Gestion complète de vos indexeurs pour Radarr, Sonarr, Lidarr..."
 
-version = "3.1.0.5799~ynh1"
+version = "3.2.1.5871~ynh1"
 
 maintainers = ["tituspijean"]
 
@@ -43,13 +43,13 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    amd64.url = "https://github.com/Prowlarr/Prowlarr/releases/download/v3.1.0.5799/Prowlarr.master.3.1.0.5799.linux-core-x64.tar.gz"
-    amd64.sha256 = "e9c66fd3d2c5e94ca51e2495eb9e99ee16004dc396cac4e74905d1408fe31767"
+    amd64.url = "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.1.5871/Prowlarr.master.3.2.1.5871.linux-core-x64.tar.gz"
+    amd64.sha256 = "70997b717873236879c997141d52d30f767aad8f5c0bdb230559262a7c675593"
 
-    arm64.url = "https://github.com/Prowlarr/Prowlarr/releases/download/v3.1.0.5799/Prowlarr.master.3.1.0.5799.linux-core-arm64.tar.gz"
-    arm64.sha256 = "1e74262cf955ee60b8091d100a109d66402e5786ede5f3b68fa77347d562174a"
-    armhf.url = "https://github.com/Prowlarr/Prowlarr/releases/download/v3.1.0.5799/Prowlarr.master.3.1.0.5799.linux-core-arm.tar.gz"
-    armhf.sha256 = "4443fd8d7f7863220888f5f4aed4c39d346efed4353f0059dd0e06d19c1d261e"
+    arm64.url = "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.1.5871/Prowlarr.master.3.2.1.5871.linux-core-arm64.tar.gz"
+    arm64.sha256 = "4b2b644e2dc9be3bbed3492dc593c2c62b574df1b378b098701dd919accb31b8"
+    armhf.url = "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.1.5871/Prowlarr.master.3.2.1.5871.linux-core-arm.tar.gz"
+    armhf.sha256 = "3cb0d2ef57d0f624e58f1692fdc0f123e68433479b894bfcb5339792638a18cd"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "^Prowlarr\\.master\\..*\\.linux-core-x64\\.tar\\.gz$"
